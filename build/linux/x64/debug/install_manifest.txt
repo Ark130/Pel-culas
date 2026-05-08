@@ -1,0 +1,12 @@
+/home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/moviesapp
+/home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/data/icudtl.dat
+/home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so
+/home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES.Z
+/home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/data/flutter_assets/shaders/stretch_effect.frag
+/home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/data/flutter_assets/version.json
+/home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/data/flutter_assets/FontManifest.json
+/home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin
+/home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/data/flutter_assets/kernel_blob.bin
+/home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/data/flutter_assets/NativeAssetsManifest.json
