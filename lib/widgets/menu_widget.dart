@@ -81,12 +81,12 @@ class PerfilContainer extends StatelessWidget {
           CircleAvatar(
             radius: 30,
             backgroundImage: NetworkImage(
-              'https://upload.wikimedia.org/wikipedia/commons/5/52/Spider-Man.jpg',
+              'https://cdn.donmai.us/original/ed/07/__manhattan_cafe_umamusume_drawn_by_higeji_higeji404__ed072156153e9edbc7e30561f4b1c009.jpg',
             ),
           ),
           const SizedBox(height: 5),
           const Text(
-            'Peter Parker',
+            'User 5',
             style: TextStyle(
               color: Colors.white,
               fontSize: 14,

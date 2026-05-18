@@ -1,6 +1,9 @@
 /home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/moviesapp
 /home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/data/icudtl.dat
 /home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so
+/home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/lib/libgtk_plugin.so
+/home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/lib/liburl_launcher_linux_plugin.so
+/home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/lib/libdartjni.so
 /home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES.Z
 /home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/data/flutter_assets/shaders/ink_sparkle.frag
 /home/zaphkiel/Documentos/Flutter/moviesapp/moviesapp/build/linux/x64/debug/bundle/data/flutter_assets/shaders/stretch_effect.frag
